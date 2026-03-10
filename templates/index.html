@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Placement Prediction</title>
+</head>
+
+<body>
+
+<h2>Student Placement Prediction</h2>
+
+<form action="/predict" method="post">
+
+Age<br>
+<input type="number" name="age"><br><br>
+
+Gender<br>
+<select name="gender">
+<option value="0">Female</option>
+<option value="1">Male</option>
+</select><br><br>
+
+Stream<br>
+<select name="stream">
+<option value="0">Computer Science</option>
+<option value="1">Information Technology</option>
+<option value="2">Electronics And Communication</option>
+<option value="3">Mechanical</option>
+</select><br><br>
+
+Internships<br>
+<input type="number" name="internships"><br><br>
+
+CGPA<br>
+<input type="number" step="0.01" name="cgpa"><br><br>
+
+Hostel<br>
+<select name="hostel">
+<option value="0">No</option>
+<option value="1">Yes</option>
+</select><br><br>
+
+History Of Backlogs<br>
+<select name="backlog">
+<option value="0">No</option>
+<option value="1">Yes</option>
+</select><br><br>
+
+<input type="submit" value="Predict">
+
+</form>
+
+</body>
+</html>
